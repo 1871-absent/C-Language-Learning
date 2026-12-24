@@ -35,3 +35,6 @@ x86/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# GCC build output
+**/build/
